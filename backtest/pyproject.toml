@@ -1,0 +1,13 @@
+[project]
+name = "backtest"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ccxt>=4.5.44",
+    "numpy>=2.4.3",
+    "pandas>=3.0.1",
+    "python-dotenv>=1.2.2",
+    "tabulate>=0.10.0",
+]
